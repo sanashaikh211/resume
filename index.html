@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sana Shaikh - Resume</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+    }
+
+    .header {
+      background: #111827;
+      color: white;
+      padding: 18px 25px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 22px;
+    }
+
+    .download {
+      background: white;
+      color: #111827;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .resume {
+      width: 95%;
+      height: calc(100vh - 75px);
+      border: none;
+      display: block;
+      margin: 0 auto;
+      background: white;
+    }
+
+    @media (max-width: 600px) {
+      .header h1 {
+        font-size: 17px;
+      }
+
+      .download {
+        padding: 8px 11px;
+        font-size: 13px;
+      }
+
+      .resume {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="header">
+    <h1>Sana Shaikh - Resume</h1>
+
+    <a
+      class="download"
+      href="Sana_Shaikh_Resume.pdf"
+      target="_blank"
+      download
+    >
+      Download Resume
+    </a>
+  </div>
+
+  <iframe
+    class="resume"
+    src="Sana_Shaikh_Resume.pdf"
+    title="Sana Shaikh Resume">
+  </iframe>
+
+</body>
+</html>
